@@ -77,15 +77,17 @@
   margin-right: 16px;
 }
 
-/* Simple pages (Home/About) */
+/* Simple pages (Home/About) — full width; each page sets its own content width and footer */
 .simple-page-content {
   padding-top: 57px;
   min-height: calc(100vh - 57px);
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding-left: 20px;
-  padding-right: 20px;
+}
+
+/* Footer at the end of each Survey Explorer page */
+.dashboard-footer {
+  background: #fff;
+  margin-top: 24px;
 }
 
 @media (max-width: 768px) {

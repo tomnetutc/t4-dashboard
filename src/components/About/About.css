@@ -1,0 +1,230 @@
+/* T4D About page — mirrors the CARE About layout (fixed section sidebar + content), in the T4D violet */
+
+.t4-about-page {
+  color: #333;
+}
+
+/* Sidebar */
+.t4-about-sidebar {
+  position: fixed;
+  left: 0;
+  top: 57px;
+  width: 250px;
+  height: calc(100vh - 57px);
+  background: linear-gradient(180deg, #ffffff 0%, var(--t4-lighter) 100%);
+  border-right: 1px solid var(--t4-border);
+  box-shadow: 2px 0 20px rgba(0, 0, 0, 0.03);
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.t4-about-sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 2rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.t4-about-sidebar a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0.875rem 1rem 0.875rem 1.5rem;
+  border-radius: 8px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+  text-decoration: none;
+  overflow: hidden;
+  transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+
+.t4-about-indicator {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: var(--t4-primary);
+  border-radius: 0 3px 3px 0;
+  opacity: 0;
+  transition: width 0.25s, opacity 0.25s;
+}
+
+.t4-about-sidebar a:hover {
+  background: rgba(107, 92, 165, 0.08);
+  color: var(--t4-primary);
+  transform: translateX(4px);
+}
+
+.t4-about-sidebar a.active {
+  background: linear-gradient(90deg, rgba(107, 92, 165, 0.13) 0%, rgba(107, 92, 165, 0.05) 100%);
+  color: var(--t4-primary);
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(107, 92, 165, 0.1);
+}
+
+.t4-about-sidebar a:hover .t4-about-indicator,
+.t4-about-sidebar a.active .t4-about-indicator { width: 3px; opacity: 1; }
+
+.t4-about-sidebar a:focus { outline: none; }
+.t4-about-sidebar a:focus-visible { box-shadow: 0 0 0 3px rgba(107, 92, 165, 0.25); }
+
+/* Content */
+.t4-about-content {
+  margin-left: 250px;
+  padding: 40px 60px 60px 40px;
+  max-width: 1150px;
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.t4-about-content section + section { margin-top: 2.5rem; }
+
+.t4-about-head {
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--t4-primary);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #333;
+  scroll-margin-top: 80px;
+}
+
+.t4-about-subhead {
+  margin: 2rem 0 1rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--t4-primary);
+  text-align: left;
+}
+
+.t4-about-content p { margin: 1rem 0 0; }
+
+.t4-about-content a { color: #0d6efd; }
+
+.t4-about-list { margin: 0.5rem 0 0; padding-left: 1.5rem; }
+.t4-about-list li { margin-top: 0.5rem; }
+
+.t4-about-download { margin-left: 1.5rem; }
+
+/* Responses by region */
+.t4-about-table {
+  margin-top: 1.25rem;
+  border-collapse: collapse;
+  min-width: 560px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.t4-about-table th {
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid var(--t4-border);
+  padding: 8px 18px 8px 0;
+}
+
+.t4-about-table td {
+  border-bottom: 1px solid #eee;
+  padding: 8px 18px 8px 0;
+}
+
+.t4-about-table .num { text-align: right; padding-right: 0; font-variant-numeric: tabular-nums; }
+.t4-about-table tr.total td { font-weight: 600; border-bottom: none; }
+
+/* Data collection team box (same treatment as CARE Acknowledgments) */
+.t4-about-ack {
+  background: #f9f9fb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.t4-about-ack h4 {
+  margin: 0 0 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--t4-primary);
+}
+
+.t4-about-ack p { margin: 0; }
+
+.t4-about-ack-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 2rem;
+  margin-top: 1rem;
+}
+
+.t4-about-ack-cols p { color: #555; line-height: 1.8; }
+
+/* Team */
+.t4-team {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.t4-team-card {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  color: #888;
+  font-size: 0.875rem;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.t4-about-content a.t4-team-card { color: #666; }
+
+.t4-team-card:hover { transform: translateY(-3px); opacity: 0.9; }
+
+.t4-team-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--t4-primary);
+  margin-bottom: 0.6rem;
+  transition: border-color 0.2s;
+}
+
+.t4-team-card:hover img { border-color: var(--t4-primary-dark); }
+.t4-team-card span { margin-top: 0.2rem; }
+.t4-team-card .t4-team-name { font-weight: 600; color: #333; }
+
+/* Citations (same treatment as CARE) */
+.t4-about-citation {
+  background: #f5f5f7;
+  padding: 1rem;
+  border-left: 3px solid var(--t4-primary);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.t4-about-content .t4-about-citation a {
+  color: var(--t4-primary);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.t4-about-content .t4-about-citation a:hover { text-decoration: underline; }
+
+/* Footer spans the page, above the fixed sidebar like CARE */
+.t4-about-footer { position: relative; z-index: 20; background: #fff; }
+
+@media (max-width: 860px) {
+  .t4-about-sidebar { display: none; }
+  .t4-about-content { margin-left: 0; padding: 28px 20px 40px; text-align: left; }
+  .t4-about-ack-cols { grid-template-columns: 1fr; }
+  .t4-about-table { min-width: 0; width: 100%; }
+}

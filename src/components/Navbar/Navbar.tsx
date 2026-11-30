@@ -7,7 +7,7 @@ const Navbar: React.FC = () => {
     <nav className="dashboard-navbar">
       <div className="navbar-brand-section">
         <svg className="navbar-logo" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="36" height="36" rx="8" fill="#1a73e8"/>
+          <rect width="36" height="36" rx="8" fill="#6B5CA5"/>
           <rect x="7" y="20" width="5" height="9" rx="1.5" fill="white"/>
           <rect x="15.5" y="13" width="5" height="16" rx="1.5" fill="white" opacity="0.85"/>
           <rect x="24" y="7" width="5" height="22" rx="1.5" fill="white" opacity="0.65"/>

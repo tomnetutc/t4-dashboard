@@ -13,6 +13,7 @@ import HouseholdPage from './components/household/HouseholdPage';
 import DemographicsPage from './components/demographics/DemographicsPage';
 import Home from './components/Home/Home';
 import About from './components/About/About';
+import SiteFooter from './components/SiteFooter/SiteFooter';
 import './App.css';
 
 // Adds/removes `is-dashboard` on body so overflow-y:hidden applies only on chart pages.
@@ -47,6 +48,7 @@ function DashboardLayout({ children }: { children: React.ReactNode }) {
         <Sidebar />
         <div className="main-area">
           {children}
+          <div className="dashboard-footer"><SiteFooter /></div>
         </div>
       </div>
     </div>

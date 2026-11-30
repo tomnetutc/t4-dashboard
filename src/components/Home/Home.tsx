@@ -1,29 +1,32 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
+import SiteFooter from '../SiteFooter/SiteFooter';
+import { US_VIEWBOX, US_NATION_PATH, US_STATE_BORDERS_PATH, CITY_POINTS } from './usMap';
+import './Home.css';
 
 const AttitudesIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M12 2a7 7 0 0 1 7 7c0 3-1.8 5.6-4.4 6.8V18h-2v2h2v2h-4v-2h2v-2h-.6C9.2 17.3 5 14.4 5 9a7 7 0 0 1 7-7z"/>
-    <circle cx="15" cy="6" r="1" fill="#005f9e" stroke="none"/>
+    <circle cx="15" cy="6" r="1" fill="#6B5CA5" stroke="none"/>
   </svg>
 );
 
 const HouseholdIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
     <polyline points="9 22 9 12 15 12 15 22"/>
   </svg>
 );
 
 const TravelIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <circle cx="12" cy="12" r="10"/>
     <polyline points="12 6 12 12 16 14"/>
   </svg>
 );
 
 const MobilityIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <rect x="5" y="2" width="14" height="20" rx="2"/>
     <line x1="12" y1="18" x2="12.01" y2="18"/>
     <path d="M9 6h6M9 10h6M9 14h4"/>
@@ -31,16 +34,16 @@ const MobilityIcon = () => (
 );
 
 const AVIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <rect x="2" y="3" width="20" height="14" rx="2"/>
     <path d="M8 21h8M12 17v4"/>
-    <circle cx="8.5" cy="10" r="1.5" fill="#005f9e" stroke="none"/>
-    <circle cx="15.5" cy="10" r="1.5" fill="#005f9e" stroke="none"/>
+    <circle cx="8.5" cy="10" r="1.5" fill="#6B5CA5" stroke="none"/>
+    <circle cx="15.5" cy="10" r="1.5" fill="#6B5CA5" stroke="none"/>
   </svg>
 );
 
 const SPIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#005f9e" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <line x1="18" y1="20" x2="18" y2="10"/>
     <line x1="12" y1="20" x2="12" y2="4"/>
     <line x1="6" y1="20" x2="6" y2="14"/>
@@ -98,24 +101,18 @@ const SECTIONS = [
   },
 ];
 
-const STAT_CHIPS = [
-  { value: '3,465', label: 'Valid Responses',   sub: 'Full deployment · 2019' },
-  { value: '4',     label: 'U.S. Cities',       sub: 'Phoenix · Atlanta · Austin · Tampa' },
-  { value: '262',   label: 'Pilot Responses',   sub: 'Phoenix · Fall 2018' },
-];
-
 const RidehailingGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#005f9e" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/>
     <rect x="9" y="11" width="14" height="10" rx="2"/>
-    <circle cx="12" cy="21" r="1" fill="#005f9e" stroke="none"/>
-    <circle cx="20" cy="21" r="1" fill="#005f9e" stroke="none"/>
+    <circle cx="12" cy="21" r="1" fill="#6B5CA5" stroke="none"/>
+    <circle cx="20" cy="21" r="1" fill="#6B5CA5" stroke="none"/>
     <path d="M9 15h2l1-3h5l1 3h2"/>
   </svg>
 );
 
 const AVGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#005f9e" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <circle cx="12" cy="12" r="9"/>
     <circle cx="12" cy="12" r="3"/>
     <line x1="12" y1="3" x2="12" y2="5"/>
@@ -130,18 +127,18 @@ const AVGoalIcon = () => (
 );
 
 const SPGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#005f9e" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <path d="M3 3v18h18"/>
     <path d="M7 16l4-4 4 4 4-6"/>
-    <circle cx="7" cy="16" r="1.2" fill="#005f9e" stroke="none"/>
-    <circle cx="11" cy="12" r="1.2" fill="#005f9e" stroke="none"/>
-    <circle cx="15" cy="16" r="1.2" fill="#005f9e" stroke="none"/>
-    <circle cx="19" cy="10" r="1.2" fill="#005f9e" stroke="none"/>
+    <circle cx="7" cy="16" r="1.2" fill="#6B5CA5" stroke="none"/>
+    <circle cx="11" cy="12" r="1.2" fill="#6B5CA5" stroke="none"/>
+    <circle cx="15" cy="16" r="1.2" fill="#6B5CA5" stroke="none"/>
+    <circle cx="19" cy="10" r="1.2" fill="#6B5CA5" stroke="none"/>
   </svg>
 );
 
 const CityGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#005f9e" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <rect x="2" y="7" width="8" height="15" rx="1"/>
     <rect x="10" y="3" width="8" height="19" rx="1"/>
     <rect x="18" y="10" width="4" height="12" rx="1"/>
@@ -177,261 +174,128 @@ const GOALS = [
   },
 ];
 
-const IMPACT = [
-  { value: '3',   label: 'Annual Reports' },
-  { value: '13+', label: 'Conference Papers' },
-  { value: '11',  label: 'Webinar Episodes' },
+// Respondents per survey region in the full 2019 deployment
+// (count of SurveyInstitution in t4_survey_data.csv: ASU 1,052 · GT 1,026 · UT 1,127 · USF 260).
+const REGIONS = [
+  { city: 'Phoenix', state: 'AZ', university: 'Arizona State University', n: 1052, labelDx: -14, anchor: 'end' as const },
+  { city: 'Austin', state: 'TX', university: 'The University of Texas at Austin', n: 1127, labelDx: -14, anchor: 'end' as const },
+  { city: 'Atlanta', state: 'GA', university: 'Georgia Tech', n: 1026, labelDx: 14, anchor: 'start' as const },
+  { city: 'Tampa', state: 'FL', university: 'University of South Florida', n: 260, labelDx: 14, anchor: 'start' as const },
 ];
+const TOTAL_N = REGIONS.reduce((s, r) => s + r.n, 0);
+
+const SurveyMap: React.FC = () => (
+  <svg className="t4-map" viewBox={US_VIEWBOX} role="img"
+    aria-label="Map of the four T4 survey regions: Phoenix, Austin, Atlanta and Tampa">
+    <path d={US_NATION_PATH} className="t4-map-land" />
+    <path d={US_STATE_BORDERS_PATH} className="t4-map-borders" />
+    {REGIONS.map((r) => {
+      const [x, y] = CITY_POINTS[r.city];
+      const radius = 9 + 9 * Math.sqrt(r.n / 1127);
+      return (
+        <g key={r.city}>
+          <circle cx={x} cy={y} r={radius + 7} className="t4-map-halo" />
+          <circle cx={x} cy={y} r={radius} className="t4-map-dot" />
+          <text x={x + r.labelDx + (r.anchor === 'end' ? -radius : radius)} y={y - 3} textAnchor={r.anchor} className="t4-map-city">
+            {r.city}, {r.state}
+          </text>
+          <text x={x + r.labelDx + (r.anchor === 'end' ? -radius : radius)} y={y + 19} textAnchor={r.anchor} className="t4-map-n">
+            {r.n.toLocaleString()} respondents
+          </text>
+        </g>
+      );
+    })}
+  </svg>
+);
 
 const Home: React.FC = () => {
   const navigate = useNavigate();
 
   return (
-    <div style={{ maxWidth: 800, margin: '0 auto', padding: '32px 28px 60px' }}>
+    <div className="t4-home">
+      {/* Hero — same structure as the CARE homepage */}
+      <section className="t4-hero">
+        <div className="t4-hero-inner">
+          <h1 className="t4-hero-title">T4D</h1>
+          <p className="t4-hero-subtitle">Transformative Transportation Technologies Survey Dashboard</p>
+          <p className="t4-hero-by">– by the TOMNET Transportation Center at Arizona State University</p>
+          <button className="t4-btn" onClick={() => navigate('/attitudes/environmental')}>Explore the Survey</button>
+        </div>
+      </section>
 
-      {/* Hero band */}
-      <div style={{
-        background: '#005f9e',
-        borderRadius: 14,
-        padding: '32px 32px 28px',
-        marginBottom: 12,
-        position: 'relative',
-        overflow: 'hidden',
-      }}>
-        {/* Decorative circles */}
-        <div style={{
-          position: 'absolute', right: -40, top: -40,
-          width: 200, height: 200, borderRadius: '50%',
-          background: 'rgba(255,255,255,0.06)',
-          pointerEvents: 'none',
-        }} />
-        <div style={{
-          position: 'absolute', right: 40, bottom: -60,
-          width: 140, height: 140, borderRadius: '50%',
-          background: 'rgba(255,255,255,0.04)',
-          pointerEvents: 'none',
-        }} />
-
-        {/* Badge */}
-        <div style={{
-          display: 'inline-flex',
-          alignItems: 'center',
-          gap: 6,
-          background: 'rgba(255,255,255,0.15)',
-          border: '0.5px solid rgba(255,255,255,0.25)',
-          borderRadius: 20,
-          padding: '4px 12px',
-          marginBottom: 14,
-        }}>
-          <div style={{ width: 8, height: 8, borderRadius: '50%', background: 'white', opacity: 0.9, flexShrink: 0 }} />
-          <span style={{ fontSize: 11, fontWeight: 500, color: 'rgba(255,255,255,0.9)' }}>
-            TOMNET · University Transportation Center
-          </span>
+      <div className="t4-home-body">
+        <div className="t4-intro">
+          <p>
+            The Transformative Transportation Technologies Survey Dashboard (T4D) is an open-source, interactive data
+            visualization and analysis platform that makes findings from the TOMNET Transformative Transportation
+            Technologies (T4) Survey widely accessible. With data from {TOTAL_N.toLocaleString()} respondents in the
+            Phoenix, Atlanta, Austin, and Tampa metropolitan areas, the dashboard reveals how people use, adapt to,
+            and view emerging transportation technologies such as ridehailing, shared mobility, and autonomous vehicles.
+          </p>
         </div>
 
-        {/* Title */}
-        <div style={{ fontSize: 22, fontWeight: 600, color: '#fff', lineHeight: 1.3, marginBottom: 10 }}>
-          TOMNET Transformative Transportation Technologies (T4) Survey
-        </div>
-
-        {/* Description */}
-        <p style={{
-          fontSize: 13,
-          color: 'rgba(255,255,255,0.82)',
-          lineHeight: 1.7,
-          margin: '0 0 22px',
-          maxWidth: '92%',
-        }}>
-          A large-scale multi-city survey by Arizona State University designed to capture public attitudes,
-          perceptions, and stated choices toward transformative mobility services — ridehailing, carsharing,
-          and autonomous vehicles. Conducted across four U.S. cities in 2018–2019, the T4 data directly
-          informs transportation demand models, policy design, and planning for future mobility.
-        </p>
-
-        {/* Stats row */}
-        <div style={{ display: 'flex', gap: 10 }}>
-          {STAT_CHIPS.map(chip => (
-            <div key={chip.value} style={{
-              flex: 1,
-              background: 'rgba(255,255,255,0.12)',
-              border: '0.5px solid rgba(255,255,255,0.2)',
-              borderRadius: 10,
-              padding: '12px 14px',
-            }}>
-              <div style={{ fontSize: 20, fontWeight: 600, color: '#fff' }}>{chip.value}</div>
-              <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.8)', marginTop: 3, fontWeight: 500 }}>{chip.label}</div>
-              <div style={{ fontSize: 10, color: 'rgba(255,255,255,0.55)', marginTop: 2 }}>{chip.sub}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* Research Goals */}
-      <div style={{
-        background: 'var(--color-background-primary)',
-        border: '0.5px solid var(--color-border-tertiary)',
-        borderRadius: 12,
-        padding: '16px 18px',
-        marginBottom: 12,
-      }}>
-        <div style={{
-          fontSize: 10,
-          fontWeight: 600,
-          color: '#9ca3af',
-          letterSpacing: '0.08em',
-          textTransform: 'uppercase',
-          marginBottom: 12,
-        }}>
-          Research Objectives
-        </div>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-          {GOALS.map(g => (
-            <div key={g.title} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-              <div style={{
-                width: 34,
-                height: 34,
-                borderRadius: 8,
-                background: '#eef5fb',
-                flexShrink: 0,
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-              }}>
-                {g.icon}
-              </div>
+        {/* Research objectives */}
+        <h2 className="t4-section-title">Research Objectives</h2>
+        <div className="t4-goals">
+          {GOALS.map((g) => (
+            <div key={g.title} className="t4-goal">
+              <div className="t4-icon-box">{g.icon}</div>
               <div>
-                <div style={{ fontSize: 12, fontWeight: 600, color: '#1a2744', marginBottom: 2 }}>{g.title}</div>
-                <div style={{ fontSize: 11, color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>{g.body}</div>
+                <div className="t4-goal-title">{g.title}</div>
+                <div className="t4-goal-body">{g.body}</div>
               </div>
             </div>
           ))}
         </div>
-      </div>
 
-      {/* Research Impact row */}
-      <div style={{
-        display: 'flex',
-        gap: 8,
-        marginBottom: 12,
-      }}>
-        {IMPACT.map(item => (
-          <div key={item.label} style={{
-            flex: 1,
-            background: '#eef5fb',
-            border: '0.5px solid #c8ddf0',
-            borderRadius: 10,
-            padding: '12px 14px',
-            textAlign: 'center',
-          }}>
-            <div style={{ fontSize: 20, fontWeight: 700, color: '#005f9e' }}>{item.value}</div>
-            <div style={{ fontSize: 11, color: '#4a7fa8', marginTop: 3, fontWeight: 500 }}>{item.label}</div>
+        {/* The data */}
+        <h2 className="t4-section-title">The T4 Survey Data</h2>
+        <div className="t4-data">
+          <div className="t4-data-text">
+            <p>
+              The dashboard is built on the TOMNET Transformative Transportation Technologies (T4) Survey, conducted
+              in 2019 by four universities of the TOMNET and D-STOP University Transportation Centers: Arizona State
+              University, Georgia Tech, The University of Texas at Austin, and the University of South Florida.
+            </p>
+            <p>
+              An identical online survey was administered in four automobile-oriented metropolitan areas, yielding{' '}
+              <strong>{TOTAL_N.toLocaleString()} valid responses</strong> and 730 variables on lifestyle attitudes,
+              current travel behavior, residential choice, vehicle ownership, ridehailing and shared mobility,
+              autonomous vehicles, and stated preference experiments. A pilot survey with 262 responses was carried
+              out in Maricopa County, Arizona, in Fall 2018.
+            </p>
+            <Link className="t4-text-link" to="/about#data-source">More about the data and how to download it →</Link>
           </div>
-        ))}
-        <div style={{
-          flex: 2,
-          background: '#eef5fb',
-          border: '0.5px solid #c8ddf0',
-          borderRadius: 10,
-          padding: '12px 14px',
-          display: 'flex',
-          alignItems: 'center',
-        }}>
-          <div>
-            <div style={{ fontSize: 11, fontWeight: 600, color: '#1a2744', marginBottom: 3 }}>
-              "The ABCs of Future Mobility" Webinar Series
-            </div>
-            <div style={{ fontSize: 10, color: '#4a7fa8', lineHeight: 1.45 }}>
-              11-episode public series presenting T4 findings to practitioners, planners, and policymakers.
-            </div>
+          <div className="t4-data-map">
+            <SurveyMap />
           </div>
+        </div>
+
+        {/* Survey sections — each card opens that part of the Survey Explorer */}
+        <h2 className="t4-section-title">Explore Survey Sections</h2>
+        <div className="t4-sections">
+          {SECTIONS.map((s) => (
+            <button key={s.id} className="t4-section-card" onClick={() => navigate(s.path)}>
+              <div className="t4-icon-box t4-icon-box-lg">{s.icon}</div>
+              <div className="t4-section-text">
+                <div className="t4-section-name">{s.title}</div>
+                <div className="t4-section-desc">{s.desc}</div>
+                <span className="t4-tag">{s.tag}</span>
+              </div>
+              <span className="t4-chevron" aria-hidden="true">›</span>
+            </button>
+          ))}
         </div>
       </div>
 
-      {/* Divider */}
-      <div style={{ display: 'flex', alignItems: 'center', margin: '18px 0 10px' }}>
-        <div style={{ flex: 1, height: '0.5px', background: 'var(--color-border-tertiary)' }} />
-        <span style={{
-          fontSize: 11,
-          fontWeight: 500,
-          color: '#9ca3af',
-          letterSpacing: '0.08em',
-          textTransform: 'uppercase',
-          whiteSpace: 'nowrap',
-          margin: '0 12px',
-        }}>
-          Explore survey sections
-        </span>
-        <div style={{ flex: 1, height: '0.5px', background: 'var(--color-border-tertiary)' }} />
-      </div>
+      {/* Call to action band */}
+      <section className="t4-cta">
+        <h2>Explore Public Attitudes Toward Emerging Transportation Technologies</h2>
+        <p>Use the T4D Dashboard to see how people in four U.S. metropolitan areas view and use ridehailing, shared mobility, and autonomous vehicles.</p>
+        <button className="t4-btn t4-btn-light" onClick={() => navigate('/attitudes/environmental')}>Survey Explorer</button>
+      </section>
 
-      {/* Section cards */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-        {SECTIONS.map(s => (
-          <div
-            key={s.id}
-            onClick={() => navigate(s.path)}
-            style={{
-              background: 'var(--color-background-primary)',
-              border: '0.5px solid var(--color-border-tertiary)',
-              borderLeft: '3px solid #005f9e',
-              borderRadius: 12,
-              padding: '14px 16px',
-              display: 'flex',
-              alignItems: 'center',
-              gap: 14,
-              cursor: 'pointer',
-              transition: 'background 0.15s',
-            }}
-            onMouseEnter={e => {
-              (e.currentTarget as HTMLDivElement).style.background = 'var(--color-background-secondary)';
-              (e.currentTarget as HTMLDivElement).style.borderColor = '#b5d4f0';
-            }}
-            onMouseLeave={e => {
-              (e.currentTarget as HTMLDivElement).style.background = 'var(--color-background-primary)';
-              (e.currentTarget as HTMLDivElement).style.borderColor = 'var(--color-border-tertiary)';
-            }}
-          >
-            {/* Icon box */}
-            <div style={{
-              width: 42,
-              height: 42,
-              flexShrink: 0,
-              background: '#eef5fb',
-              borderRadius: 10,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}>
-              {s.icon}
-            </div>
-
-            {/* Card content */}
-            <div style={{ flex: 1 }}>
-              <div style={{ fontSize: 13, fontWeight: 600, color: '#1a2744', marginBottom: 3 }}>
-                {s.title}
-              </div>
-              <div style={{ fontSize: 12, color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>
-                {s.desc}
-              </div>
-              <span style={{
-                display: 'inline-block',
-                fontSize: 10,
-                fontWeight: 500,
-                color: '#005f9e',
-                background: '#eef5fb',
-                borderRadius: 4,
-                padding: '2px 6px',
-                marginTop: 4,
-              }}>
-                {s.tag}
-              </span>
-            </div>
-
-            {/* Chevron */}
-            <div style={{ fontSize: 18, color: '#9ca3af', flexShrink: 0 }}>›</div>
-          </div>
-        ))}
-      </div>
+      <SiteFooter />
     </div>
   );
 };
