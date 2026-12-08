@@ -54,23 +54,23 @@
 }
 
 .t4-about-sidebar a:hover {
-  background: rgba(107, 92, 165, 0.08);
+  background: rgba(14, 116, 144, 0.08);
   color: var(--t4-primary);
   transform: translateX(4px);
 }
 
 .t4-about-sidebar a.active {
-  background: linear-gradient(90deg, rgba(107, 92, 165, 0.13) 0%, rgba(107, 92, 165, 0.05) 100%);
+  background: linear-gradient(90deg, rgba(14, 116, 144, 0.13) 0%, rgba(14, 116, 144, 0.05) 100%);
   color: var(--t4-primary);
   font-weight: 500;
-  box-shadow: 0 2px 8px rgba(107, 92, 165, 0.1);
+  box-shadow: 0 2px 8px rgba(14, 116, 144, 0.1);
 }
 
 .t4-about-sidebar a:hover .t4-about-indicator,
 .t4-about-sidebar a.active .t4-about-indicator { width: 3px; opacity: 1; }
 
 .t4-about-sidebar a:focus { outline: none; }
-.t4-about-sidebar a:focus-visible { box-shadow: 0 0 0 3px rgba(107, 92, 165, 0.25); }
+.t4-about-sidebar a:focus-visible { box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.25); }
 
 /* Content */
 .t4-about-content {

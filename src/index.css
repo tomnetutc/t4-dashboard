@@ -2,13 +2,13 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-/* T4D identity colour (see src/theme.ts) */
+/* T4D identity colour: deep cyan (T3D is purple, CARE green, TMD blue) */
 :root {
-  --t4-primary: #6B5CA5;
-  --t4-primary-dark: #54478A;
-  --t4-light: #F1EEF8;
-  --t4-lighter: #F8F7FC;
-  --t4-border: #DCD6EC;
+  --t4-primary: #0E7490;
+  --t4-primary-dark: #0B5E75;
+  --t4-light: #E6F3F6;
+  --t4-lighter: #F4FAFB;
+  --t4-border: #CDE6EC;
 }
 
 body {

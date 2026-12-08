@@ -5,28 +5,28 @@ import { US_VIEWBOX, US_NATION_PATH, US_STATE_BORDERS_PATH, CITY_POINTS } from '
 import './Home.css';
 
 const AttitudesIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M12 2a7 7 0 0 1 7 7c0 3-1.8 5.6-4.4 6.8V18h-2v2h2v2h-4v-2h2v-2h-.6C9.2 17.3 5 14.4 5 9a7 7 0 0 1 7-7z"/>
-    <circle cx="15" cy="6" r="1" fill="#6B5CA5" stroke="none"/>
+    <circle cx="15" cy="6" r="1" fill="#0E7490" stroke="none"/>
   </svg>
 );
 
 const HouseholdIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
     <polyline points="9 22 9 12 15 12 15 22"/>
   </svg>
 );
 
 const TravelIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <circle cx="12" cy="12" r="10"/>
     <polyline points="12 6 12 12 16 14"/>
   </svg>
 );
 
 const MobilityIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <rect x="5" y="2" width="14" height="20" rx="2"/>
     <line x1="12" y1="18" x2="12.01" y2="18"/>
     <path d="M9 6h6M9 10h6M9 14h4"/>
@@ -34,16 +34,16 @@ const MobilityIcon = () => (
 );
 
 const AVIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <rect x="2" y="3" width="20" height="14" rx="2"/>
     <path d="M8 21h8M12 17v4"/>
-    <circle cx="8.5" cy="10" r="1.5" fill="#6B5CA5" stroke="none"/>
-    <circle cx="15.5" cy="10" r="1.5" fill="#6B5CA5" stroke="none"/>
+    <circle cx="8.5" cy="10" r="1.5" fill="#0E7490" stroke="none"/>
+    <circle cx="15.5" cy="10" r="1.5" fill="#0E7490" stroke="none"/>
   </svg>
 );
 
 const SPIcon = () => (
-  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6B5CA5" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <line x1="18" y1="20" x2="18" y2="10"/>
     <line x1="12" y1="20" x2="12" y2="4"/>
     <line x1="6" y1="20" x2="6" y2="14"/>
@@ -102,17 +102,17 @@ const SECTIONS = [
 ];
 
 const RidehailingGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/>
     <rect x="9" y="11" width="14" height="10" rx="2"/>
-    <circle cx="12" cy="21" r="1" fill="#6B5CA5" stroke="none"/>
-    <circle cx="20" cy="21" r="1" fill="#6B5CA5" stroke="none"/>
+    <circle cx="12" cy="21" r="1" fill="#0E7490" stroke="none"/>
+    <circle cx="20" cy="21" r="1" fill="#0E7490" stroke="none"/>
     <path d="M9 15h2l1-3h5l1 3h2"/>
   </svg>
 );
 
 const AVGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <circle cx="12" cy="12" r="9"/>
     <circle cx="12" cy="12" r="3"/>
     <line x1="12" y1="3" x2="12" y2="5"/>
@@ -127,18 +127,18 @@ const AVGoalIcon = () => (
 );
 
 const SPGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <path d="M3 3v18h18"/>
     <path d="M7 16l4-4 4 4 4-6"/>
-    <circle cx="7" cy="16" r="1.2" fill="#6B5CA5" stroke="none"/>
-    <circle cx="11" cy="12" r="1.2" fill="#6B5CA5" stroke="none"/>
-    <circle cx="15" cy="16" r="1.2" fill="#6B5CA5" stroke="none"/>
-    <circle cx="19" cy="10" r="1.2" fill="#6B5CA5" stroke="none"/>
+    <circle cx="7" cy="16" r="1.2" fill="#0E7490" stroke="none"/>
+    <circle cx="11" cy="12" r="1.2" fill="#0E7490" stroke="none"/>
+    <circle cx="15" cy="16" r="1.2" fill="#0E7490" stroke="none"/>
+    <circle cx="19" cy="10" r="1.2" fill="#0E7490" stroke="none"/>
   </svg>
 );
 
 const CityGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#6B5CA5" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
     <rect x="2" y="7" width="8" height="15" rx="1"/>
     <rect x="10" y="3" width="8" height="19" rx="1"/>
     <rect x="18" y="10" width="4" height="12" rx="1"/>
@@ -249,7 +249,7 @@ const Home: React.FC = () => {
         </div>
 
         {/* The data */}
-        <h2 className="t4-section-title">The T4 Survey Data</h2>
+        <h2 className="t4-section-title">T4 Survey Data</h2>
         <div className="t4-data">
           <div className="t4-data-text">
             <p>
