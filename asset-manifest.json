@@ -1,13 +1,19 @@
 {
   "files": {
-    "main.css": "/t4d/static/css/main.b99e1c10.css",
-    "main.js": "/t4d/static/js/main.ffc3f8c3.js",
-    "index.html": "/t4d/index.html",
-    "main.b99e1c10.css.map": "/t4d/static/css/main.b99e1c10.css.map",
-    "main.ffc3f8c3.js.map": "/t4d/static/js/main.ffc3f8c3.js.map"
+    "main.css": "/t4d/static/css/main.2b70b5eb.css",
+    "main.js": "/t4d/static/js/main.bf22edd1.js",
+    "static/media/utaustin.png": "/t4d/static/media/utaustin.4d9c4d8501c077e9dfcb.png",
+    "static/media/mohammed.jpg": "/t4d/static/media/mohammed.6ed7fc21a93ecbf013f4.jpg",
+    "static/media/us-dot.png": "/t4d/static/media/us-dot.b1e24565fc71f21c4ab1.png",
+    "static/media/rpendyala.png": "/t4d/static/media/rpendyala.ac1140527b497c3c02ed.png",
+    "static/media/asu.png": "/t4d/static/media/asu.dd3034a1c788d6228ec6.png",
+    "static/media/tomnet.png": "/t4d/static/media/tomnet.acf267644c12e604d5ef.png",
+    "static/media/tbd.png": "/t4d/static/media/tbd.87218437eb2c8eab3ecd.png",
+    "static/media/ibatur.jpg": "/t4d/static/media/ibatur.7609cb8082a7ecf6b27c.jpg",
+    "index.html": "/t4d/index.html"
   },
   "entrypoints": [
-    "static/css/main.b99e1c10.css",
-    "static/js/main.ffc3f8c3.js"
+    "static/css/main.2b70b5eb.css",
+    "static/js/main.bf22edd1.js"
   ]
 }
