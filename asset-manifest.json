@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/t4d/static/css/main.2b70b5eb.css",
-    "main.js": "/t4d/static/js/main.bf22edd1.js",
+    "main.css": "/t4d/static/css/main.b47f53d0.css",
+    "main.js": "/t4d/static/js/main.26cab944.js",
     "static/media/utaustin.png": "/t4d/static/media/utaustin.4d9c4d8501c077e9dfcb.png",
     "static/media/mohammed.jpg": "/t4d/static/media/mohammed.6ed7fc21a93ecbf013f4.jpg",
     "static/media/us-dot.png": "/t4d/static/media/us-dot.b1e24565fc71f21c4ab1.png",
@@ -13,7 +13,7 @@
     "index.html": "/t4d/index.html"
   },
   "entrypoints": [
-    "static/css/main.2b70b5eb.css",
-    "static/js/main.bf22edd1.js"
+    "static/css/main.b47f53d0.css",
+    "static/js/main.26cab944.js"
   ]
 }
