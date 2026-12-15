@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/t4d/static/css/main.b47f53d0.css",
-    "main.js": "/t4d/static/js/main.26cab944.js",
+    "main.js": "/t4d/static/js/main.eb8a8f6c.js",
     "static/media/utaustin.png": "/t4d/static/media/utaustin.4d9c4d8501c077e9dfcb.png",
     "static/media/mohammed.jpg": "/t4d/static/media/mohammed.6ed7fc21a93ecbf013f4.jpg",
     "static/media/us-dot.png": "/t4d/static/media/us-dot.b1e24565fc71f21c4ab1.png",
@@ -9,11 +9,11 @@
     "static/media/asu.png": "/t4d/static/media/asu.dd3034a1c788d6228ec6.png",
     "static/media/tomnet.png": "/t4d/static/media/tomnet.acf267644c12e604d5ef.png",
     "static/media/tbd.png": "/t4d/static/media/tbd.87218437eb2c8eab3ecd.png",
-    "static/media/ibatur.jpg": "/t4d/static/media/ibatur.7609cb8082a7ecf6b27c.jpg",
+    "static/media/ibatur.jpg": "/t4d/static/media/ibatur.206fd92552f33970f0c3.jpg",
     "index.html": "/t4d/index.html"
   },
   "entrypoints": [
     "static/css/main.b47f53d0.css",
-    "static/js/main.26cab944.js"
+    "static/js/main.eb8a8f6c.js"
   ]
 }
