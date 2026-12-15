@@ -12,7 +12,7 @@ const Navbar: React.FC = () => {
           <rect x="15.5" y="13" width="5" height="16" rx="1.5" fill="white" opacity="0.85"/>
           <rect x="24" y="7" width="5" height="22" rx="1.5" fill="white" opacity="0.65"/>
         </svg>
-        <span className="navbar-brand-title">T4 Survey Dashboard</span>
+        <span className="navbar-brand-title">T4 Dashboard</span>
       </div>
       <div className="navbar-links">
         <NavLink to="/home" className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>

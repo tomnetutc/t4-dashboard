@@ -195,16 +195,16 @@ const About: React.FC = () => {
         <section>
           <h3 id="about" className="t4-about-head">About</h3>
           <p>
-            The Transformative Transportation Technologies Survey Dashboard (T4D) is an open-source platform designed to
+            The T4 Dashboard (Transformative Transportation Technologies Survey Dashboard) is an open-source platform designed to
             provide insights into how people use, adapt to, and view emerging transportation technologies, including
             ridehailing, shared mobility services, and autonomous vehicles. The platform uses data from the TOMNET
             Transformative Transportation Technologies (T4) Survey, which was collected in 2019 from 3,465 residents of
-            the Phoenix, Atlanta, Austin, and Tampa metropolitan areas. The T4D Dashboard is sponsored by{' '}
+            the Phoenix, Atlanta, Austin, and Tampa metropolitan areas. The T4 Dashboard is sponsored by{' '}
             <a href="https://tbd.ctr.utexas.edu/" target="_blank" rel="noopener noreferrer">The National Center for Understanding Future Travel Behavior and Demand (TBD)</a>,
             a University Transportation Center funded by the U.S. Department of Transportation, and is housed within the
             Center's <a href="https://tbd-center.github.io/" target="_blank" rel="noopener noreferrer">Travel Behavior Data (TBD) Hub</a>,
             which brings a variety of dashboards into a single unified platform, providing a one-stop shop for data-driven
-            insights on travel behavior and demand. The T4D Dashboard was developed primarily by the{' '}
+            insights on travel behavior and demand. The T4 Dashboard was developed primarily by the{' '}
             <a href="https://tomnet-utc.engineering.asu.edu/" target="_blank" rel="noopener noreferrer">TOMNET Transportation Center</a>{' '}
             group at Arizona State University.
           </p>

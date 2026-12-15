@@ -229,3 +229,6 @@
   .t4-hero-subtitle { font-size: 19px; }
   .t4-cta h2 { font-size: 24px; }
 }
+
+/* T4 Survey Data heading sits inside the text column (Irfan, Dec 8) */
+.t4-data-title { text-align: left; margin: 0 0 14px; }

@@ -42,6 +42,15 @@ const AVIcon = () => (
   </svg>
 );
 
+const DemographicsIcon = () => (
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="9" cy="8" r="3.2"/>
+    <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+    <circle cx="17" cy="9" r="2.4"/>
+    <path d="M15.5 14.2c.5-.1 1-.2 1.5-.2 2.8 0 5 2.2 5 5"/>
+  </svg>
+);
+
 const SPIcon = () => (
   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0E7490" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
     <line x1="18" y1="20" x2="18" y2="10"/>
@@ -58,22 +67,6 @@ const SECTIONS = [
     title: 'General Attitudes & Preferences',
     desc: 'Lifestyle attitudes on technology, environment, privacy, and transit — 28 Likert-scale statements capturing how values shape travel choices.',
     tag: '28 attitude variables',
-  },
-  {
-    id: 'household',
-    path: '/household/licensing-ownership',
-    icon: <HouseholdIcon />,
-    title: 'Household Vehicles & Residential',
-    desc: 'Vehicle ownership counts, ADAS feature adoption, driver license status, and residential location preferences relative to transit access.',
-    tag: 'Vehicles · Housing',
-  },
-  {
-    id: 'travel',
-    path: '/travel/commute-patterns',
-    icon: <TravelIcon />,
-    title: 'Current Travel Patterns',
-    desc: 'Commute mode and frequency, long-distance travel habits, telework adoption, and delivery service usage across all four cities.',
-    tag: 'Commute · Modes',
   },
   {
     id: 'mobility',
@@ -99,78 +92,29 @@ const SECTIONS = [
     desc: 'Four discrete choice experiments: private vs. shared ridehailing, AV adoption modality, in-vehicle activity preferences during AV rides, and mode ranking for social trips.',
     tag: '4 experiments',
   },
-];
-
-const RidehailingGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/>
-    <rect x="9" y="11" width="14" height="10" rx="2"/>
-    <circle cx="12" cy="21" r="1" fill="#0E7490" stroke="none"/>
-    <circle cx="20" cy="21" r="1" fill="#0E7490" stroke="none"/>
-    <path d="M9 15h2l1-3h5l1 3h2"/>
-  </svg>
-);
-
-const AVGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-    <circle cx="12" cy="12" r="9"/>
-    <circle cx="12" cy="12" r="3"/>
-    <line x1="12" y1="3" x2="12" y2="5"/>
-    <line x1="12" y1="19" x2="12" y2="21"/>
-    <line x1="3" y1="12" x2="5" y2="12"/>
-    <line x1="19" y1="12" x2="21" y2="12"/>
-    <line x1="5.64" y1="5.64" x2="7.05" y2="7.05"/>
-    <line x1="16.95" y1="16.95" x2="18.36" y2="18.36"/>
-    <line x1="18.36" y1="5.64" x2="16.95" y2="7.05"/>
-    <line x1="7.05" y1="16.95" x2="5.64" y2="18.36"/>
-  </svg>
-);
-
-const SPGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M3 3v18h18"/>
-    <path d="M7 16l4-4 4 4 4-6"/>
-    <circle cx="7" cy="16" r="1.2" fill="#0E7490" stroke="none"/>
-    <circle cx="11" cy="12" r="1.2" fill="#0E7490" stroke="none"/>
-    <circle cx="15" cy="16" r="1.2" fill="#0E7490" stroke="none"/>
-    <circle cx="19" cy="10" r="1.2" fill="#0E7490" stroke="none"/>
-  </svg>
-);
-
-const CityGoalIcon = () => (
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#0E7490" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-    <rect x="2" y="7" width="8" height="15" rx="1"/>
-    <rect x="10" y="3" width="8" height="19" rx="1"/>
-    <rect x="18" y="10" width="4" height="12" rx="1"/>
-    <line x1="4" y1="10" x2="4" y2="10.01"/>
-    <line x1="4" y1="13" x2="4" y2="13.01"/>
-    <line x1="4" y1="16" x2="4" y2="16.01"/>
-    <line x1="13" y1="7" x2="13" y2="7.01"/>
-    <line x1="13" y1="11" x2="13" y2="11.01"/>
-    <line x1="13" y1="15" x2="13" y2="15.01"/>
-  </svg>
-);
-
-const GOALS = [
   {
-    icon: <RidehailingGoalIcon />,
-    title: 'Ridehailing & Shared Mobility',
-    body: 'Understand who uses ridehailing services, how often, and what drives adoption or avoidance across demographic groups.',
+    id: 'travel',
+    path: '/travel/commute-patterns',
+    icon: <TravelIcon />,
+    title: 'Current Travel Patterns',
+    desc: 'Commute mode and frequency, long-distance travel habits, telework adoption, and delivery service usage across all four cities.',
+    tag: 'Commute · Modes',
   },
   {
-    icon: <AVGoalIcon />,
-    title: 'Autonomous Vehicle Readiness',
-    body: 'Gauge public familiarity, safety perceptions, and willingness to adopt AVs across different ownership and usage scenarios.',
+    id: 'household',
+    path: '/household/licensing-ownership',
+    icon: <HouseholdIcon />,
+    title: 'Household Vehicles & Residential',
+    desc: 'Vehicle ownership counts, ADAS feature adoption, driver license status, and residential location preferences relative to transit access.',
+    tag: 'Vehicles · Housing',
   },
   {
-    icon: <SPGoalIcon />,
-    title: 'Stated Preference Modeling',
-    body: 'Elicit trade-off decisions through designed choice experiments to calibrate future demand models for new mobility options.',
-  },
-  {
-    icon: <CityGoalIcon />,
-    title: 'Cross-City Comparison',
-    body: 'Compare attitudes and behaviors across four geographically and demographically diverse U.S. cities to find regional differences.',
+    id: 'demographics',
+    path: '/demographics/individual',
+    icon: <DemographicsIcon />,
+    title: 'Demographics',
+    desc: 'Who answered the survey: individual attributes, household composition, economic and housing characteristics, and geography across the four regions.',
+    tag: 'Person · Household',
   },
 ];
 
@@ -216,7 +160,7 @@ const Home: React.FC = () => {
       {/* Hero — same structure as the CARE homepage */}
       <section className="t4-hero">
         <div className="t4-hero-inner">
-          <h1 className="t4-hero-title">T4D</h1>
+          <h1 className="t4-hero-title">T4 Dashboard</h1>
           <p className="t4-hero-subtitle">Transformative Transportation Technologies Survey Dashboard</p>
           <p className="t4-hero-by">– by the TOMNET Transportation Center at Arizona State University</p>
           <button className="t4-btn" onClick={() => navigate('/attitudes/environmental')}>Explore the Survey</button>
@@ -226,43 +170,28 @@ const Home: React.FC = () => {
       <div className="t4-home-body">
         <div className="t4-intro">
           <p>
-            The Transformative Transportation Technologies Survey Dashboard (T4D) is an open-source, interactive data
-            visualization and analysis platform that makes findings from the TOMNET Transformative Transportation
-            Technologies (T4) Survey widely accessible. With data from {TOTAL_N.toLocaleString()} respondents in the
-            Phoenix, Atlanta, Austin, and Tampa metropolitan areas, the dashboard reveals how people use, adapt to,
-            and view emerging transportation technologies such as ridehailing, shared mobility, and autonomous vehicles.
+            The T4 Dashboard is an open-source, interactive data visualization and analysis platform that makes
+            findings from the TOMNET Transformative Transportation Technologies (T4) Survey widely accessible. With
+            data collected in 2019 from {TOTAL_N.toLocaleString()} respondents in the Phoenix, Atlanta, Austin, and
+            Tampa metropolitan areas, the dashboard reveals how people use, adapt to, and view emerging transportation
+            technologies such as ridehailing, shared mobility, and autonomous vehicles.
           </p>
         </div>
 
-        {/* Research objectives */}
-        <h2 className="t4-section-title">Research Objectives</h2>
-        <div className="t4-goals">
-          {GOALS.map((g) => (
-            <div key={g.title} className="t4-goal">
-              <div className="t4-icon-box">{g.icon}</div>
-              <div>
-                <div className="t4-goal-title">{g.title}</div>
-                <div className="t4-goal-body">{g.body}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-
         {/* The data */}
-        <h2 className="t4-section-title">T4 Survey Data</h2>
         <div className="t4-data">
           <div className="t4-data-text">
+            <h2 className="t4-section-title t4-data-title">T4 Survey Data</h2>
             <p>
-              The dashboard is built on the TOMNET Transformative Transportation Technologies (T4) Survey, conducted
-              in 2019 by four universities of the TOMNET and D-STOP University Transportation Centers: Arizona State
-              University, Georgia Tech, The University of Texas at Austin, and the University of South Florida.
+              The TOMNET Transformative Transportation Technologies (T4) Survey was conducted in 2019 by researchers
+              from four universities: Arizona State University, Georgia Tech, The University of Texas at Austin, and
+              the University of South Florida.
             </p>
             <p>
-              An identical online survey was administered in four automobile-oriented metropolitan areas, yielding{' '}
-              <strong>{TOTAL_N.toLocaleString()} valid responses</strong> and 730 variables on lifestyle attitudes,
-              current travel behavior, residential choice, vehicle ownership, ridehailing and shared mobility,
-              autonomous vehicles, and stated preference experiments. A pilot survey with 262 responses was carried
-              out in Maricopa County, Arizona, in Fall 2018.
+              The survey was administered in four automobile-oriented metropolitan areas and yielded{' '}
+              <strong>{TOTAL_N.toLocaleString()} valid responses</strong>. It includes a comprehensive set of 730
+              variables on lifestyle attitudes, current travel behavior, residential choice, vehicle ownership,
+              ridehailing and shared mobility, autonomous vehicles, stated preference experiments, and demographics.
             </p>
             <Link className="t4-text-link" to="/about#data-source">More about the data and how to download it →</Link>
           </div>
@@ -291,7 +220,7 @@ const Home: React.FC = () => {
       {/* Call to action band */}
       <section className="t4-cta">
         <h2>Explore Public Attitudes Toward Emerging Transportation Technologies</h2>
-        <p>Use the T4D Dashboard to see how people in four U.S. metropolitan areas view and use ridehailing, shared mobility, and autonomous vehicles.</p>
+        <p>Use the T4 Dashboard to see how people in four U.S. metropolitan areas view and use ridehailing, shared mobility, and autonomous vehicles.</p>
         <button className="t4-btn t4-btn-light" onClick={() => navigate('/attitudes/environmental')}>Survey Explorer</button>
       </section>
 
