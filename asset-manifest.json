@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/t4d/static/css/main.b47f53d0.css",
-    "main.js": "/t4d/static/js/main.eb8a8f6c.js",
-    "static/media/utaustin.png": "/t4d/static/media/utaustin.4d9c4d8501c077e9dfcb.png",
-    "static/media/mohammed.jpg": "/t4d/static/media/mohammed.6ed7fc21a93ecbf013f4.jpg",
-    "static/media/us-dot.png": "/t4d/static/media/us-dot.b1e24565fc71f21c4ab1.png",
-    "static/media/rpendyala.png": "/t4d/static/media/rpendyala.ac1140527b497c3c02ed.png",
-    "static/media/asu.png": "/t4d/static/media/asu.dd3034a1c788d6228ec6.png",
-    "static/media/tomnet.png": "/t4d/static/media/tomnet.acf267644c12e604d5ef.png",
-    "static/media/tbd.png": "/t4d/static/media/tbd.87218437eb2c8eab3ecd.png",
-    "static/media/ibatur.jpg": "/t4d/static/media/ibatur.206fd92552f33970f0c3.jpg",
-    "index.html": "/t4d/index.html"
+    "main.css": "/t4-dashboard/static/css/main.b47f53d0.css",
+    "main.js": "/t4-dashboard/static/js/main.c2df074d.js",
+    "static/media/utaustin.png": "/t4-dashboard/static/media/utaustin.4d9c4d8501c077e9dfcb.png",
+    "static/media/mohammed.jpg": "/t4-dashboard/static/media/mohammed.6ed7fc21a93ecbf013f4.jpg",
+    "static/media/us-dot.png": "/t4-dashboard/static/media/us-dot.b1e24565fc71f21c4ab1.png",
+    "static/media/rpendyala.png": "/t4-dashboard/static/media/rpendyala.ac1140527b497c3c02ed.png",
+    "static/media/asu.png": "/t4-dashboard/static/media/asu.dd3034a1c788d6228ec6.png",
+    "static/media/tomnet.png": "/t4-dashboard/static/media/tomnet.acf267644c12e604d5ef.png",
+    "static/media/tbd.png": "/t4-dashboard/static/media/tbd.87218437eb2c8eab3ecd.png",
+    "static/media/ibatur.jpg": "/t4-dashboard/static/media/ibatur.206fd92552f33970f0c3.jpg",
+    "index.html": "/t4-dashboard/index.html"
   },
   "entrypoints": [
     "static/css/main.b47f53d0.css",
-    "static/js/main.eb8a8f6c.js"
+    "static/js/main.c2df074d.js"
   ]
 }
