@@ -232,3 +232,4 @@
 
 /* T4 Survey Data heading sits inside the text column (Irfan, Dec 8) */
 .t4-data-title { text-align: left; margin: 0 0 14px; }
+.t4-intro + .t4-data { margin-top: 40px; }
